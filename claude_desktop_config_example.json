@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "greenhouse-hiring": {
+      "command": "python3",
+      "args": [
+        "/Users/chapmjx/vibe_coding/learning/hiring-assistant/server.py"
+      ],
+      "env": {
+        "GREENHOUSE_API_KEY": "your_api_key_here"
+      }
+    }
+  }
+}
